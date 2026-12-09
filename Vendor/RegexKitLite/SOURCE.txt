@@ -1,0 +1,3 @@
+Source: https://downloads.sourceforge.net/regexkit/RegexKitLite-4.0.tar.bz2
+SHA-256: 568d82c9af870f250e7d1f82fb3620c124a4e87aae2a4d791dbc101d3fd1ba46
+Files: RegexKitLite.h, RegexKitLite.m, License.html

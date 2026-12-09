@@ -1,0 +1,186 @@
+PODS:
+  - ChameleonFramework (2.1.0):
+    - ChameleonFramework/Default (= 2.1.0)
+  - ChameleonFramework/Default (2.1.0)
+  - Classy (1.0.0)
+  - cocore (1.2.6)
+  - coobjc (1.2.0):
+    - cocore (~> 1.2.0)
+  - DACircularProgress (2.3.1)
+  - DateTools (2.0.0)
+  - DZNEmptyDataSet (1.8.1)
+  - Fork-MWPhotoBrowser (2.1.5.8):
+    - DACircularProgress
+    - MBProgressHUD
+    - SDWebImage (~> 4.4.6)
+  - IQKeyboardManager (6.5.5)
+  - KissXML (5.3.1):
+    - KissXML/All (= 5.3.1)
+  - KissXML/Additions (5.3.1):
+    - KissXML/Core
+  - KissXML/All (5.3.1):
+    - KissXML/Additions
+    - KissXML/Core
+  - KissXML/Core (5.3.1)
+  - MagicalRecord (2.3.2):
+    - MagicalRecord/Core (= 2.3.2)
+  - MagicalRecord/Core (2.3.2)
+  - Masonry (1.1.0)
+  - MBProgressHUD (1.2.0)
+  - MGJRouter (0.10.0)
+  - mvc-base (0.3.7.4):
+    - DZNEmptyDataSet
+    - MagicalRecord
+    - Masonry
+    - MGJRouter
+    - oc-string
+    - ReactiveObjC
+    - ui-base
+  - oc-base (0.0.7):
+    - MagicalRecord
+    - MGJRouter
+    - ReactiveObjC
+    - RegexKitLite
+  - oc-date (0.0.3):
+    - DateTools
+  - oc-string (0.0.6):
+    - RegexKitLite (~> 4.0)
+  - pop (1.0.12)
+  - PromiseKit (6.13.1):
+    - PromiseKit/CorePromise (= 6.13.1)
+    - PromiseKit/Foundation (= 6.13.1)
+    - PromiseKit/UIKit (= 6.13.1)
+  - PromiseKit/CorePromise (6.13.1)
+  - PromiseKit/Foundation (6.13.1):
+    - PromiseKit/CorePromise
+  - PromiseKit/UIKit (6.13.1):
+    - PromiseKit/CorePromise
+  - ReactiveObjC (3.1.1)
+  - RegexKitLite (4.0)
+  - SDWebImage (4.4.8):
+    - SDWebImage/Core (= 4.4.8)
+  - SDWebImage/Core (4.4.8)
+  - SVProgressHUD (2.2.5)
+  - TYSnapshotScroll (0.1.9)
+  - ui-base (0.1.5):
+    - ChameleonFramework
+    - Classy
+    - IQKeyboardManager
+    - Masonry
+    - oc-string
+    - pop
+    - SVProgressHUD (~> 2.2.5)
+
+DEPENDENCIES:
+  - ChameleonFramework (from `Vendor/Pods/ChameleonFramework`)
+  - Classy (from `Vendor/Pods/Classy`)
+  - cocore (from `Vendor/Pods/cocore`)
+  - coobjc (from `Vendor/Pods/coobjc`)
+  - DACircularProgress (from `Vendor/Pods/DACircularProgress`)
+  - DateTools (from `Vendor/Pods/DateTools`)
+  - DZNEmptyDataSet (from `Vendor/Pods/DZNEmptyDataSet`)
+  - Fork-MWPhotoBrowser (from `Vendor/Pods/Fork-MWPhotoBrowser`)
+  - IQKeyboardManager (from `Vendor/Pods/IQKeyboardManager`)
+  - KissXML (from `Vendor/Pods/KissXML`)
+  - MagicalRecord (from `Vendor/Pods/MagicalRecord`)
+  - Masonry (from `Vendor/Pods/Masonry`)
+  - MBProgressHUD (from `Vendor/Pods/MBProgressHUD`)
+  - MGJRouter (from `Vendor/MGJRouter`)
+  - mvc-base (from `Vendor/Pods/mvc-base`)
+  - oc-base (from `Vendor/Pods/oc-base`)
+  - oc-date (from `Vendor/Pods/oc-date`)
+  - oc-string (from `Vendor/Pods/oc-string`)
+  - pop (from `Vendor/Pods/pop`)
+  - PromiseKit (from `Vendor/Pods/PromiseKit`)
+  - ReactiveObjC (from `Vendor/Pods/ReactiveObjC`)
+  - RegexKitLite (from `Vendor/RegexKitLite`)
+  - SDWebImage (from `Vendor/Pods/SDWebImage`)
+  - SVProgressHUD (from `Vendor/Pods/SVProgressHUD`)
+  - TYSnapshotScroll (from `Vendor/Pods/TYSnapshotScroll`)
+  - ui-base (from `Vendor/Pods/ui-base`)
+
+EXTERNAL SOURCES:
+  ChameleonFramework:
+    :path: Vendor/Pods/ChameleonFramework
+  Classy:
+    :path: Vendor/Pods/Classy
+  cocore:
+    :path: Vendor/Pods/cocore
+  coobjc:
+    :path: Vendor/Pods/coobjc
+  DACircularProgress:
+    :path: Vendor/Pods/DACircularProgress
+  DateTools:
+    :path: Vendor/Pods/DateTools
+  DZNEmptyDataSet:
+    :path: Vendor/Pods/DZNEmptyDataSet
+  Fork-MWPhotoBrowser:
+    :path: Vendor/Pods/Fork-MWPhotoBrowser
+  IQKeyboardManager:
+    :path: Vendor/Pods/IQKeyboardManager
+  KissXML:
+    :path: Vendor/Pods/KissXML
+  MagicalRecord:
+    :path: Vendor/Pods/MagicalRecord
+  Masonry:
+    :path: Vendor/Pods/Masonry
+  MBProgressHUD:
+    :path: Vendor/Pods/MBProgressHUD
+  MGJRouter:
+    :path: Vendor/MGJRouter
+  mvc-base:
+    :path: Vendor/Pods/mvc-base
+  oc-base:
+    :path: Vendor/Pods/oc-base
+  oc-date:
+    :path: Vendor/Pods/oc-date
+  oc-string:
+    :path: Vendor/Pods/oc-string
+  pop:
+    :path: Vendor/Pods/pop
+  PromiseKit:
+    :path: Vendor/Pods/PromiseKit
+  ReactiveObjC:
+    :path: Vendor/Pods/ReactiveObjC
+  RegexKitLite:
+    :path: Vendor/RegexKitLite
+  SDWebImage:
+    :path: Vendor/Pods/SDWebImage
+  SVProgressHUD:
+    :path: Vendor/Pods/SVProgressHUD
+  TYSnapshotScroll:
+    :path: Vendor/Pods/TYSnapshotScroll
+  ui-base:
+    :path: Vendor/Pods/ui-base
+
+SPEC CHECKSUMS:
+  ChameleonFramework: c32cc83f6314d41b7b85ed439fc1a5365679ca8b
+  Classy: 6111e471761bb6fb11cfc028bbe25c0a03566e69
+  cocore: d6abaa4dd8c15115290362b9accbb42cc2bce9a0
+  coobjc: 090a460e32e90d0e820e64c31cf7b79dece51a7c
+  DACircularProgress: 4dd437c0fc3da5161cb289e07ac449493d41db71
+  DateTools: 933ac9c490f21f92127cf690ccd8c397e0126caf
+  DZNEmptyDataSet: 9525833b9e68ac21c30253e1d3d7076cc828eaa7
+  Fork-MWPhotoBrowser: 4b71409369c9c5efcef0e378a4b311ade0e0c514
+  IQKeyboardManager: 3a8b9e603f8b0eeaf5f096a1f2b2cfcf121992ef
+  KissXML: 6b0d8a681eab46ebb9cf11290f7b16d96a1e3dd7
+  MagicalRecord: c1e92a35ccfaad76aa87d596d95e8e62c7b875cb
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MBProgressHUD: 3ee5efcc380f6a79a7cc9b363dd669c5e1ae7406
+  MGJRouter: 15d94541eb2cc81eff7d577337288feb7ae9575f
+  mvc-base: e8cba2f21c1e8955080d2c473c7a775d1bf083ea
+  oc-base: 89a0703e76e0e31efa8429ea3e666d8daa5c78ca
+  oc-date: b011b14f259770ff605fd3437a3a8b4d467e5baf
+  oc-string: 21daf685eb8c767f904eb57f9b6f75422cb44d18
+  pop: d582054913807fd11fd50bfe6a539d91c7e1a55a
+  PromiseKit: a3f297e0581c98f3527d925c23aeddd4737878a2
+  ReactiveObjC: 011caa393aa0383245f2dcf9bf02e86b80b36040
+  RegexKitLite: 3129a7561f04c82d3c8bc3bed73e24bec2cbfe42
+  SDWebImage: defb05d223dd166c31c5bb200840671e76c1e69c
+  SVProgressHUD: 1428aafac632c1f86f62aa4243ec12008d7a51d6
+  TYSnapshotScroll: 98d7c469fb9798c6a7338af54b1155fc6a848987
+  ui-base: 78d75e30e4537b725132da83a6994d5cc922c7d7
+
+PODFILE CHECKSUM: aba9c2c351b5ef192c4ba4b40d93669923e8ac9b
+
+COCOAPODS: 1.16.2

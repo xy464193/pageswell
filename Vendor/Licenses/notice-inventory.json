@@ -1,0 +1,636 @@
+{
+  "schema": "pageswell-notice-inventory-v1",
+  "historical_index_sha256": "7a5f331ba54868f5936fb95d949a9dc5a6020d4b646bffb45b13ddc54271d5e8",
+  "active_dependencies": {
+    "ChameleonFramework": {
+      "version": "2.1.0",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/ChameleonFramework/LICENSE.md"
+      ],
+      "podspec": {
+        "file": "LICENSE.md",
+        "type": "MIT"
+      }
+    },
+    "Classy": {
+      "version": "1.0.0",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/Classy/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "DACircularProgress": {
+      "version": "2.3.1",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/DACircularProgress/LICENSE.md"
+      ],
+      "podspec": "MIT"
+    },
+    "DZNEmptyDataSet": {
+      "version": "1.8.1",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/DZNEmptyDataSet/LICENSE"
+      ],
+      "podspec": {
+        "file": "LICENSE",
+        "type": "MIT"
+      }
+    },
+    "DateTools": {
+      "version": "2.0.0",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/DateTools/LICENSE"
+      ],
+      "podspec": {
+        "file": "LICENSE",
+        "type": "MIT"
+      }
+    },
+    "Fork-MWPhotoBrowser": {
+      "version": "2.1.5.8",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/Fork-MWPhotoBrowser/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "IQKeyboardManager": {
+      "version": "6.5.5",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/IQKeyboardManager/LICENSE.md"
+      ],
+      "podspec": "MIT"
+    },
+    "KissXML": {
+      "version": "5.3.1",
+      "text_classification": "BSD-1-Clause-like",
+      "notes": "One source-retention condition; podspec MIT conflicts.",
+      "paths": [
+        "Vendor/Pods/KissXML/LICENSE.txt"
+      ],
+      "podspec": {
+        "file": "LICENSE.txt",
+        "type": "MIT"
+      }
+    },
+    "MBProgressHUD": {
+      "version": "1.2.0",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/MBProgressHUD/LICENSE"
+      ],
+      "podspec": {
+        "file": "LICENSE",
+        "type": "MIT"
+      }
+    },
+    "MGJRouter": {
+      "version": "0.10.0",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/MGJRouter/LICENSE"
+      ],
+      "podspec": [
+        "s.license      = \"MIT\"",
+        "# s.license      = { :type => \"MIT\", :file => \"FILE_LICENSE\" }"
+      ]
+    },
+    "MagicalRecord": {
+      "version": "2.3.2",
+      "text_classification": "MIT-like with credits requirement",
+      "notes": "Original explicitly requires link in App credits.",
+      "paths": [
+        "Vendor/Pods/MagicalRecord/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "Masonry": {
+      "version": "1.1.0",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/Masonry/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "PromiseKit": {
+      "version": "6.13.1",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/PromiseKit/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "ReactiveObjC": {
+      "version": "3.1.1",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/ReactiveObjC/LICENSE.md"
+      ],
+      "podspec": {
+        "file": "LICENSE.md",
+        "type": "MIT"
+      }
+    },
+    "RegexKitLite": {
+      "version": "4.0",
+      "text_classification": "BSD-3-Clause-like",
+      "notes": "Retain binary notices; no endorsement.",
+      "paths": [
+        "Vendor/RegexKitLite/License.html"
+      ],
+      "podspec": [
+        "s.license = 'BSD'"
+      ]
+    },
+    "SDWebImage": {
+      "version": "4.4.8",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/SDWebImage/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "SVProgressHUD": {
+      "version": "2.2.5",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/SVProgressHUD/LICENSE"
+      ],
+      "podspec": {
+        "file": "LICENSE",
+        "type": "MIT"
+      }
+    },
+    "TYSnapshotScroll": {
+      "version": "0.1.9",
+      "text_classification": "MIT-like",
+      "notes": "Original permissive notice; retain copyright and permission text.",
+      "paths": [
+        "Vendor/Pods/TYSnapshotScroll/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "cocore": {
+      "version": "1.2.6",
+      "text_classification": "Apache-2.0",
+      "notes": "Original license text; preserve notices and applicable changes. Podspec declaration differs.",
+      "paths": [
+        "Vendor/Pods/cocore/LICENSE"
+      ],
+      "podspec": {
+        "text": "           Alibaba-INC copyright\n",
+        "type": "Copyright"
+      }
+    },
+    "coobjc": {
+      "version": "1.2.0",
+      "text_classification": "Apache-2.0",
+      "notes": "Original license text; preserve notices and applicable changes. Podspec declaration differs.",
+      "paths": [
+        "Vendor/Pods/coobjc/LICENSE"
+      ],
+      "podspec": {
+        "text": "           Alibaba-INC copyright\n",
+        "type": "Copyright"
+      }
+    },
+    "mvc-base": {
+      "version": "0.3.7.4",
+      "text_classification": "Apache-2.0",
+      "notes": "Original license text; preserve notices and applicable changes.",
+      "paths": [
+        "Vendor/Pods/mvc-base/LICENSE"
+      ],
+      "podspec": "Apache License, Version 2.0"
+    },
+    "oc-base": {
+      "version": "0.0.7",
+      "text_classification": "Apache-2.0",
+      "notes": "Original license text; preserve notices and applicable changes. Podspec declaration differs.",
+      "paths": [
+        "Vendor/Pods/oc-base/LICENSE"
+      ],
+      "podspec": "MIT"
+    },
+    "oc-date": {
+      "version": "0.0.3",
+      "text_classification": "Apache-2.0",
+      "notes": "Original license text; preserve notices and applicable changes.",
+      "paths": [
+        "Vendor/Pods/oc-date/LICENSE"
+      ],
+      "podspec": "Apache License, Version 2.0"
+    },
+    "oc-string": {
+      "version": "0.0.6",
+      "text_classification": "Apache-2.0",
+      "notes": "Original license text; preserve notices and applicable changes.",
+      "paths": [
+        "Vendor/Pods/oc-string/LICENSE"
+      ],
+      "podspec": "Apache License, Version 2.0"
+    },
+    "pop": {
+      "version": "1.0.12",
+      "text_classification": "BSD-3-Clause-like",
+      "notes": "Retain binary notices; no endorsement.",
+      "paths": [
+        "Vendor/Pods/pop/LICENSE"
+      ],
+      "podspec": {
+        "type": "BSD"
+      }
+    },
+    "ui-base": {
+      "version": "0.1.5",
+      "text_classification": "Apache-2.0 declared; YYKit MIT headers; original standalone license absent",
+      "notes": "23/23 original snapshot files hash-match; pinned podspec explicitly declares Apache 2.0. Added standard Apache text and YYKit attribution, not an original upstream ui-base LICENSE. Exact historical tag authorization remains UNCONFIRMED.",
+      "paths": [
+        "Vendor/Licenses/ui-base-0.1.5-declared-apache-2.0.txt",
+        "Vendor/Licenses/ui-base-0.1.5-yykit-mit.txt"
+      ],
+      "podspec": "Apache License, Version 2.0"
+    }
+  },
+  "notices": [
+    {
+      "inventory_match": null,
+      "path": "LICENSE",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/ChameleonFramework/LICENSE.md",
+      "sha256": "683d2cd7c5028048c38c8c56b6d06c7eee07374257aabf2e509493bc2143f075"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/Classy/LICENSE",
+      "sha256": "981efcc0f43a4489c9a42347ffef6d4fae0a3540169acc325dbaa3461890a124"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/DACircularProgress/LICENSE.md",
+      "sha256": "04423f4fa881ac9d500f74bdbdaed76214258bb8bbbe876c6cba1201a3be3aa8"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/DZNEmptyDataSet/LICENSE",
+      "sha256": "612c4134570776434b02b0ff31d9d57b3e4b139d765250086bafd3b055444bb4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/DateTools/LICENSE",
+      "sha256": "2eb7e2b006dc7823fa25ad3eef9e89dbe9ac9ee58664772b80913329bdbf2516"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/Fork-MWPhotoBrowser/LICENSE",
+      "sha256": "95787bc7d866de7f8084fc5f0f072c5a20258a9e4d5d73751bb4cf0505548904"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/IQKeyboardManager/LICENSE.md",
+      "sha256": "76005dcdc802ba1cbd1d4cc8fd18b39fcb7d1bd44f1886956a38e9af45ac522b"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/KissXML/LICENSE.txt",
+      "sha256": "6476a7a2a8f24119018d2f482e06e0bfcb27ba5ef5e659d29e694534110759ed"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/MBProgressHUD/LICENSE",
+      "sha256": "3e4d494d81649c6ed26b1701f8c49ecf3710a47fd6220b3b0a21b422ba5b46f3"
+    },
+    {
+      "inventory_match": null,
+      "path": "Vendor/MGJRouter/LICENSE",
+      "sha256": "1d5ce4c615616572362fa2d2b0aabe97ac38314bed3f2aa602a7fc975085894f"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/MagicalRecord/LICENSE",
+      "sha256": "bf9d85a8012dfd9f86629fc8ecdb454e37d4532a5bebd2c4135b64fbd51bea5a"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/Masonry/LICENSE",
+      "sha256": "d7c02d2d8e24ff1651e02b2cf850754cf89448324390e814db3a591fe8fe15f4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/PromiseKit/LICENSE",
+      "sha256": "85aa852d282e28fbb7b83d48df2ceac43e72a20cc9a8fd2b1a545037002e6d2d"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/ReactiveObjC/LICENSE.md",
+      "sha256": "095fec1a3d6ad029fe0661fa6092a272d50af016b1771992e0bba9b2a73e7763"
+    },
+    {
+      "inventory_match": null,
+      "path": "Vendor/RegexKitLite/License.html",
+      "sha256": "ea952daac3f18b3a5f4f1975a74f0495345689322a0764804cef02df582184fd"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/SDWebImage/LICENSE",
+      "sha256": "f7c06e74fe28fcd5b1ae4fd16610899fc2a3ae32705cb4d1f5ed89973cb03e66"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/SVProgressHUD/LICENSE",
+      "sha256": "12206b323a81a553b9828453e3482cdb63aa437d65cb5def2f730d82c86a1e99"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/TYSnapshotScroll/LICENSE",
+      "sha256": "b524300e9c4b5934bd11bb66ee636545c2c4bfb6016a736e11885102df6ce991"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/cocore/LICENSE",
+      "sha256": "82b42ad488c9da25252158230ae0d2a6b886d1b75d6be0f7aa55cc51ea5bf451"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/coobjc/LICENSE",
+      "sha256": "82b42ad488c9da25252158230ae0d2a6b886d1b75d6be0f7aa55cc51ea5bf451"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/mvc-base/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/oc-base/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/oc-date/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/oc-string/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Pods/pop/LICENSE",
+      "sha256": "1b6b518f424884b69af55d199674ae7b0b22a1b8811c57b0d1da4f1b70de946e"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/Licenses/ui-util-historical-LICENSE.txt",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/MathJax/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/MathJax/fonts/HTML-CSS/Asana-Math/OFL.txt",
+      "sha256": "4f844878a55b04f2c697098a9534d8e49872e4daa618ef0eed5ad2c7751f8d93"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/MathJax/fonts/HTML-CSS/Neo-Euler/OFL.txt",
+      "sha256": "c7fb7064771baf843313cc04e13920706ed806e03d880e14832091162e1e5f14"
+    },
+    {
+      "inventory_match": true,
+      "path": "Vendor/MathJax/fonts/HTML-CSS/STIX-Web/OFL.txt",
+      "sha256": "b09d41d953cf61743516ca10c4805a434ef7b739c7643b648bd998bb67c4fc01"
+    },
+    {
+      "path": "Vendor/Licenses/ui-base-0.1.5-declared-apache-2.0.txt",
+      "sha256": "232f4f37735e9018c0f6b50ce8397e0f2b9b2487d7deb79874df2537b10117d8",
+      "inventory_match": false,
+      "provenance": "Pageswell supplemental notice; not an upstream snapshot file"
+    },
+    {
+      "path": "Vendor/Licenses/ui-base-0.1.5-yykit-mit.txt",
+      "sha256": "7760d60ee5b06a30ff653e067eb84562b281714e05cb715f799ffb2fc61779ce",
+      "inventory_match": false,
+      "provenance": "Pageswell supplemental notice; not an upstream snapshot file"
+    },
+    {
+      "path": "Vendor/Licenses/GTMNSString-HTML-local-header.txt",
+      "sha256": "5ba314a5ed3766dd85f61b4ddfe72496d087af83390148d5682122400583f2ce",
+      "inventory_match": false,
+      "provenance": "Pageswell local-source attribution; not upstream standalone license",
+      "source_files": [
+        {
+          "path": "Functions/Parser/Classes/GTMNSString+HTML.h",
+          "sha256": "aca92e03e84ecc4e34ec66c45f00acb02150bc3deb1c8d3c40ce239858a0725c"
+        },
+        {
+          "path": "Functions/Parser/Classes/GTMNSString+HTML.m",
+          "sha256": "89b1391940e78dfa2782c8419cb938ddd811767fe0db35f2dbc2ec196b5297f2"
+        }
+      ]
+    },
+    {
+      "path": "Vendor/WebComponents/marked/NOTICE.txt",
+      "sha256": "4045a47737437ce7a7584d2eb2a45175407425e158118994db9d5aac3f349697",
+      "inventory_match": false,
+      "provenance": "Official marked release; see Vendor/WebComponents/provenance.json",
+      "source_files": [
+        {
+          "path": "Functions/HTML/marked.js",
+          "sha256": "f8c7f128939415995e2219e8a84bec42fab27f5980d22e361339e6901da5eadf"
+        },
+        {
+          "path": "Vendor/WebComponents/marked/LICENSE",
+          "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+        }
+      ]
+    },
+    {
+      "path": "Vendor/Licenses/active-source-attributions.txt",
+      "sha256": "05c2d09758e3968bbd9bf558bd65658ad9e331b05dc7787fa181952260ebd22d",
+      "inventory_match": false,
+      "provenance": "Verbatim local source attribution headers; not a legal opinion or historical license reconstruction",
+      "source_files": [
+        {
+          "path": "Vendor/Pods/Classy/Classy/Reflection/CASRuntimeExtensions.m",
+          "sha256": "b607dc6603623fdfb92548ac8f0578d5c117a5f521955c9f6c87913bc8fc09e3"
+        },
+        {
+          "path": "Vendor/Pods/ReactiveObjC/ReactiveObjC/extobjc/RACEXTKeyPathCoding.h",
+          "sha256": "98a3e3240cdf2ebb60aa5882d27be3be9d84a645c78f558d75a7313128791e6f"
+        },
+        {
+          "path": "Vendor/Pods/ReactiveObjC/ReactiveObjC/extobjc/RACEXTRuntimeExtensions.h",
+          "sha256": "31ce08c3327ecb817540a71f068158552e7e5cd32d83927210f6d04a17f33eed"
+        },
+        {
+          "path": "Vendor/Pods/ReactiveObjC/ReactiveObjC/extobjc/RACEXTRuntimeExtensions.m",
+          "sha256": "dbec9cd2fff47e6f9a19039b039e9ddeaec47691b69cf8bad7c5bbaf18ae0841"
+        },
+        {
+          "path": "Vendor/Pods/ReactiveObjC/ReactiveObjC/extobjc/RACEXTScope.h",
+          "sha256": "5090a9020f24e1114af8f5fca848e7908e7274908e46babfe7e2fd0bec6e653f"
+        },
+        {
+          "path": "Vendor/Pods/ReactiveObjC/ReactiveObjC/extobjc/RACmetamacros.h",
+          "sha256": "e34422e39029c76b1182830762292ebd1383bc6a9248bca973ead2bad56fe495"
+        },
+        {
+          "path": "Vendor/Pods/cocore/cocore/co_autorelease.h",
+          "sha256": "ec0e72e8ddcbe31257d7a33e15ffea6d2b832302068386db1b6755dbcaa03969"
+        },
+        {
+          "path": "Vendor/Pods/cocore/cocore/co_autorelease.mm",
+          "sha256": "f3d8a6e79d0ba08eece70bf1333984c768fc01a2eed14396bdccfe1019ae0e19"
+        },
+        {
+          "path": "Vendor/Pods/cocore/cocore/co_csp.h",
+          "sha256": "9bf68d081989bdcb18563808db37714dbbbd1fdb9e2b7c1a5c77cd80138e66b6"
+        },
+        {
+          "path": "Vendor/Pods/cocore/cocore/co_csp.m",
+          "sha256": "8352f75932aa01246f8911f830c89ca74913e6c58fa47adbc8d967991bc79690"
+        },
+        {
+          "path": "Vendor/Pods/cocore/cocore/cofishhook.c",
+          "sha256": "dffa03beb392249233684571639912599527460847d6d0c2d1bda191da98257c"
+        },
+        {
+          "path": "Vendor/Pods/cocore/cocore/cofishhook.h",
+          "sha256": "23acdd6fea489bdd767b56945de03cc203fcd438c7ae63441a560b1b41cf13f1"
+        },
+        {
+          "path": "Vendor/Pods/coobjc/coobjc/promise/COPromise.h",
+          "sha256": "56c7dae3a84b44760244a0902a294a67572f9c36f2807d15a5502207f2534454"
+        },
+        {
+          "path": "Vendor/Pods/coobjc/coobjc/promise/COPromise.m",
+          "sha256": "373b210c5710c4eb1f111fb2aeb9af0db3e7e0a8284cc2cc85b4397642240ae7"
+        },
+        {
+          "path": "Vendor/Pods/mvc-base/Classes/Util/UIViewController+BackButtonHandler.h",
+          "sha256": "a7ca0d4e289bd44bc8a65273139abc025f0f36cab6f610b3cf5ee1241b078838"
+        },
+        {
+          "path": "Vendor/Pods/mvc-base/Classes/Util/UIViewController+BackButtonHandler.m",
+          "sha256": "64c09f1a3b09f4e811f4b1b3a31cd757205cb48ecacc1e25ac1ff4d15d233d0e"
+        },
+        {
+          "path": "Vendor/Pods/oc-string/Classes/NSData+YYAdd.h",
+          "sha256": "06ae53f2302ec3a209c21c17c7989ea170b4d492955ba3cb5f9a92c2c63768c3"
+        },
+        {
+          "path": "Vendor/Pods/oc-string/Classes/NSData+YYAdd.m",
+          "sha256": "b09680b8aa65744068d36e75977091801491b888207c2c87958259d821fc79c2"
+        },
+        {
+          "path": "Vendor/Pods/oc-string/Classes/NSString+YYAdd.h",
+          "sha256": "b7e96b65939e9ab7e18d94dd608f5ec2e768e0b2f303a0fa84706ec133acf63c"
+        },
+        {
+          "path": "Vendor/Pods/oc-string/Classes/NSString+YYAdd.m",
+          "sha256": "ff83af1ce223815e26fb6f73bbc56d6813ac298aec1d7430189aae59acf966a6"
+        },
+        {
+          "path": "Vendor/Pods/oc-string/Classes/YYKitMacro.h",
+          "sha256": "f6303836ec9dfcda1e8b342532507f8c87299a8c0de7c5fa07760a61fb543b69"
+        },
+        {
+          "path": "Vendor/Pods/pop/pop/WebCore/FloatConversion.h",
+          "sha256": "71b47618ee09617f95901de9f51c082e4fccfa48a431571922ef0d433e9a5d62"
+        },
+        {
+          "path": "Vendor/Pods/pop/pop/WebCore/TransformationMatrix.cpp",
+          "sha256": "7a3b4c5cd97eb02421fa6025153723149083b4dd5451a6bd08fe63ea18ca4b57"
+        },
+        {
+          "path": "Vendor/Pods/pop/pop/WebCore/TransformationMatrix.h",
+          "sha256": "acbed063f016636bf9fb14fbea256a8fec6fa2fe49b19375fe5b9617b21c55f1"
+        },
+        {
+          "path": "Vendor/Pods/pop/pop/WebCore/UnitBezier.h",
+          "sha256": "b9e9fbfe9addd8579844817dfcb45a188d03df0c39199b263d510cfb8cf7072f"
+        }
+      ]
+    },
+    {
+      "path": "Vendor/DOMPurify/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "inventory_match": false,
+      "provenance": "Exact npm 3.5.0 Apache-2.0 license election",
+      "source_files": [
+        {
+          "path": "Vendor/DOMPurify/dist/purify.js",
+          "sha256": "3f0bc73b49c3f827ed57182b52a4ffd928c3cd2ca5fac6c476574ed4b9da2b3d"
+        }
+      ]
+    },
+    {
+      "path": "Vendor/DOMPurify/BABEL-HELPERS-LICENSE.txt",
+      "sha256": "8f6ece191737d4561a20341f480e62351fd2952823d1e190a140aa61145bdfda",
+      "inventory_match": false,
+      "provenance": "Babel helper MIT attribution for bundled UMD",
+      "source_files": [
+        {
+          "path": "Vendor/DOMPurify/dist/purify.js",
+          "sha256": "3f0bc73b49c3f827ed57182b52a4ffd928c3cd2ca5fac6c476574ed4b9da2b3d"
+        }
+      ]
+    },
+    {
+      "path": "Vendor/WebComponents/highlight/NOTICE.txt",
+      "sha256": "6e737204fd80aa0bfb01b21c7cba128035fd58214905f66132de49f15227b5c1",
+      "inventory_match": false,
+      "provenance": "Official highlight release; see Vendor/WebComponents/provenance.json",
+      "source_files": [
+        {
+          "path": "Functions/HTML/h.js",
+          "sha256": "e14f6bef83757d14518f19699008cb33c5b3ae05cc6b60a9bb17b7bad3909ed1"
+        },
+        {
+          "path": "Vendor/WebComponents/highlight/LICENSE",
+          "sha256": "6c081431591d9df696c82dc598fe1423765b8a299b200ed00b281afd0f64c490"
+        },
+        {
+          "path": "Vendor/WebComponents/highlight/CDN-LICENSE",
+          "sha256": "5f289f36595e0ef6c53d9f4b4e51d7cc1efc5e2b3ba6130a875d177c54789eaf"
+        }
+      ]
+    }
+  ],
+  "notice_resource_sha256": "61e4b965a547a3bceaa0cdd4f2939567a664607d2d1852074c728eb767a8584d",
+  "retired_dependencies": [
+    "KSCrash",
+    "MMKV",
+    "oc-util",
+    "ui-util"
+  ],
+  "status": "39 reviewed notice entries including historical ui-util attribution; legal/privacy signoff not done"
+}

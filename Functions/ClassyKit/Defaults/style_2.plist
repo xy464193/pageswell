@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>$iconColor</key>
+	<string>#000000</string>
+	<key>$main-text-color</key>
+	<string>#51321B</string>
+	<key>$main-text-color-readed</key>
+	<string>#807F7D</string>
+	<key>$sub-text-color</key>
+	<string>#A09F9D</string>
+	<key>$main-tint-color</key>
+	<string>#BD10E0</string>
+	<key>$main-separator-color</key>
+	<string>#F8F3E8</string>
+	<key>$main-bg-color</key>
+	<string>#F8EFDC</string>
+	<key>$bar-tint-color</key>
+	<string>#F8F3E8</string>
+	<key>$sub-bg-color</key>
+	<string>#F8F1E3</string>
+	<key>$indicatorStyle</key>
+	<string>1</string>
+</dict>
+</plist>

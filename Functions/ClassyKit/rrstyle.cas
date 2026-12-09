@@ -1,0 +1,127 @@
+
+@import "style.cas";
+
+UILabel.mainPageSpecialBtnItem {
+    text-color $main-text-color-readed
+}
+
+DZNEmptyDataSetView > ^UIButton {
+    title-text-attributes: @{
+        foreground-color $main-tint-color
+    }
+}
+
+^UITableViewCell > ^UIView > ^UILabel.MainLabel {
+    text-color $main-text-color
+}
+
+^UITableViewCell > ^UIView > ^UILabel.MainLabelReaded {
+    text-color $main-text-color-readed
+}
+
+^UITableViewCell > ^UIView > UITextField.Input {
+    text-color $main-tint-color
+    tint-color $main-tint-color
+}
+
+^UITableViewCell > ^UIView > UILabel.BtnLabel{
+    text-color $main-tint-color
+}
+
+
+^UITableViewCell > ^UIView > UILabel.SubLabel {
+    text-color $main-tint-color
+}
+
+^UITableViewCell > ^UIView > UILabel.DateLabel {
+    text-color $sub-text-color
+}
+
+^UITableViewCell > ^UIView > UILabel.NumLabel {
+    text-color $sub-text-color
+}
+
+^UITableViewCell > ^UIView > ^UIImageView {
+    tintColor $main-tint-color
+}
+
+^UICollectionViewCell > ^UIView > ^UIImageView  {
+    tintColor $main-tint-color
+}
+
+^UITableViewCell > ^UIView > UILabel.TitleLabel
+{
+    text-color $sub-text-color
+}
+
+
+^UITableViewCell {
+    tint-color $main-tint-color
+}
+
+^UITableViewCell > ^UIView.TitleContentView {
+    backgroundColor $bar-tint-color
+}
+
+UIProgressView {
+    progressTintColor $main-tint-color
+}
+
+UILabel.TipLabel {
+    text-color $sub-text-color
+}
+
+
+^UIView.bgView
+{
+    backgroundColor $main-bg-color
+}
+
+
+UIView.statuCover {
+    backgroundColor $bar-tint-color
+}
+
+
+UILabel.ArticleSubLabel{
+    text-color $sub-text-color
+}
+
+UILabel.ToastLabel{
+    text-color white
+}
+
+
+UIToolbar.PhotoToolBar{
+    barTintColor black
+    tintColor white
+}
+
+UIView.SeparaterView
+{
+    backgroundColor $main-separator-color
+}
+
+UIView.selectView {
+    backgroundColor $main-separator-color
+}
+
+
+^ UIScrollView {
+    indicatorStyle $indicatorStyle
+}
+
+^UISearchBar.sbar {
+    barTintColor $main-text-color
+    tintColor $main-tint-color
+    
+}
+
+^UIActivityIndicatorView{
+    tintColor $main-text-color
+}
+
+
+^UIRefreshControl{
+    tintColor $main-text-color
+}

@@ -1,0 +1,36 @@
+{
+    "setting": [
+        {
+            "title": "reader.behavior.startup",
+            "type": 2
+        },
+        {
+            "title": "reader.behavior.open-unread",
+            "value": "reader.behavior.open-unread-detail",
+            "action": "changeEnterUnread:",
+            "switchkey": "kEnterUnread",
+            "select": "enterUnreadSetting",
+            "type": 3
+        },
+        {
+            "title": "reader.behavior.notifications",
+            "type": 2
+        },
+        {
+            "title": "reader.behavior.new-article-notifications",
+            "value": "reader.behavior.new-article-notifications-detail",
+            "action": "changeNoti:",
+            "switchkey": "kBackgroundFetchNoti",
+            "select": "notiSetting",
+            "type": 3
+        },
+        {
+            "title": "reader.app-icon-badge",
+            "value": "reader.behavior.badge-detail",
+            "action": "changeNotiBadge:",
+            "switchkey": "kBackgroundFetchNotiBadge",
+            "select": "badgeSetting",
+            "type": 3
+        }
+    ]
+}

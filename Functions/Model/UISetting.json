@@ -1,0 +1,79 @@
+{
+    "setting": [
+        {
+            "title": "reader.appearance.text",
+            "type": 2
+        },
+        {
+            "title": "reader.interface-font",
+            "action": "selectInterfaceFont:",
+            "select": [
+                "reader.appearance.font.system",
+                "reader.appearance.font.serif",
+                "reader.appearance.font.rounded"
+            ],
+            "type": 1
+        },
+        {
+            "title": "reader.appearance.system-size",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderCustomUISize",
+            "type": 3
+        },
+        {
+            "title": "reader.appearance.size",
+            "action": "adjustInterfaceSize",
+            "type": 1
+        },
+        {
+            "title": "reader.appearance.counts",
+            "type": 2
+        },
+        {
+            "title": "reader.appearance.count.starred",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderHideStarredCount",
+            "type": 3
+        },
+        {
+            "title": "reader.appearance.count.unread",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderHideUnreadCount",
+            "type": 3
+        },
+        {
+            "title": "reader.appearance.count.all",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderHideAllCount",
+            "type": 3
+        },
+        {
+            "title": "reader.appearance.articles",
+            "type": 2
+        },
+        {
+            "title": "reader.show-feed-icons",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderHidesFeedIcons",
+            "type": 3
+        },
+        {
+            "title": "reader.list.show-summaries",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "kHideArticleDetial",
+            "type": 3
+        },
+        {
+            "title": "reader.list.show-thumbnails",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderShowsArticleThumbnails",
+            "type": 3
+        },
+        {
+            "title": "reader.dim-read-articles",
+            "action": "changeAppearanceSwitch:",
+            "switchkey": "RRReaderKeepsReadContrast",
+            "type": 3
+        }
+    ]
+}

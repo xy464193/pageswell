@@ -1,0 +1,30 @@
+{
+  "version": "3.5.0",
+  "license_elected": "Apache-2.0",
+  "upstream": "https://github.com/cure53/DOMPurify/tree/3.5.0",
+  "npm_tarball": "https://registry.npmjs.org/dompurify/-/dompurify-3.5.0.tgz",
+  "tarball_sha256": "faa5f2bfe2814384b83d6edb4ed66812fbfdb2a654b4d59edd4b12304058ec20",
+  "registry_integrity": "sha512-LYC0ZkE8P1V42JsRYTwMdme/2ET8SpOc5AA2eOFjP/IadvRd2fwiT4TVz5vkfy0XUx12aS2UaRkTnfVPNOv9vw==",
+  "runtime": "dist/purify.js",
+  "nested_license": "BABEL-HELPERS-LICENSE.txt",
+  "nested_license_source": "https://raw.githubusercontent.com/babel/babel/main/packages/babel-helpers/LICENSE",
+  "runtime_dependencies": "Standalone browser UMD; optional @types/trusted-types not installed or bundled",
+  "scope": "Exact npm source and UMD build/map; full upstream build-tool source for corresponding-source release must be reviewed separately.",
+  "files": {
+    "BABEL-HELPERS-LICENSE.txt": "8f6ece191737d4561a20341f480e62351fd2952823d1e190a140aa61145bdfda",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "LICENSE-MPL": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    "README.md": "1ea23a29acfd000af3e8e5a881dca3ad48e555dc1ec6facf42aa29ec2b158cf7",
+    "dist/purify.js": "3f0bc73b49c3f827ed57182b52a4ffd928c3cd2ca5fac6c476574ed4b9da2b3d",
+    "dist/purify.js.map": "059cd5e06a6a2e43fbcf3ae4134e4e5771d33f67562700ac96783e73581c6253",
+    "package.json": "64948f0ae814bced613a4bfd34a8502d75e097599304988423cd4098d6528713",
+    "src/attrs.ts": "2c15077a49f25308de8630ec4b29014a3c9eecb3f96cd9b5073809c08200caf4",
+    "src/config.ts": "40f799c360e64197b42531daa68dfa15da910f3a12bd4a3e00f9b4f720df20ba",
+    "src/license_header": "5803fa925ae1703b9c752921c95a321570e6cabf06fcf2de895ddaf1687cebef",
+    "src/purify.ts": "77142a61ab365ff79e2d0fdd1018364342793ae9d64164af25484d1a922b46c7",
+    "src/regexp.ts": "e688ad39cf5b54ba43f409bf06fbf519015dd1080770667b3cd3f5a10afc9874",
+    "src/tags.ts": "e48c98a0f9836cc41fb0c25e2603cc0cb69a0466867e7850343ab31af8485030",
+    "src/types.ts": "5542166c674743d8237098e733838ebc8dc8746559298d909db33ff351892d26",
+    "src/utils.ts": "007367ca9132a767ab7c3ce6821af3a07745add8b766295d6f80f04e5e3476f6"
+  }
+}

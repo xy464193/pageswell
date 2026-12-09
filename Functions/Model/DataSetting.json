@@ -1,0 +1,36 @@
+{
+    "setting": [
+        {
+            "title": "reader.manage-data",
+            "value": null,
+            "action": null,
+            "switchkey": null,
+            "select": null,
+            "type": 2
+        },
+            {
+                "title": "reader.import-opml",
+                "value": null,
+                "action": "openOPML",
+                "switchkey": null,
+                "select": null,
+                "type": 1
+            },
+            {
+                "title": "reader.export-opml-file",
+                "value": null,
+                "action": "exportOPML:",
+                "switchkey": null,
+                "select": null,
+                "type": 1
+            },
+            {
+                "title": "reader.manual-icloud-backup",
+                "value": "iCloud",
+                "action": "openUISetting:",
+                "switchkey": null,
+                "select": null,
+                "type": 4
+            }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+  "files": [
+    {
+      "path": "Functions/ClassyKit/Fonts/SourceHanSerifCN-Light.otf",
+      "sha256": "bbcb3ec1b48cd3dd19b65bdba073c1723d7a41bdad0e3a6e449000bfbff3e615",
+      "size": 11090240
+    },
+    {
+      "path": "Functions/ClassyKit/Fonts/SourceHanSerifCN-Regular.otf",
+      "sha256": "1ddaf8183212f81e5b9a5b8c87a24aab8b7d2ff8f05eb3f6eaab341a7a285e58",
+      "size": 11257480
+    },
+    {
+      "path": "Functions/ClassyKit/Fonts/SourceHanSerifCN-SemiBold.otf",
+      "sha256": "c058c0bd712ff3d9e9176a22650de8d0dcdb15396235cb6e3e373e6dc455d7bc",
+      "size": 11453056
+    },
+    {
+      "path": "Functions/Custom/RPFontLoader.h",
+      "sha256": "85c7d669625b973db1f75df22224291338e652dd5b61446b0312cebecc148fc5",
+      "size": 387
+    },
+    {
+      "path": "Functions/Custom/RPFontLoader.m",
+      "sha256": "f7179a228109dc35e9918598bff8b32cc0a1e7413a78861718f3b0d41fb8e1e3",
+      "size": 1708
+    },
+    {
+      "path": "Scenes/Setting Scene/Presenter/RRWebSettingPresenter.h",
+      "sha256": "da29a6d8a5b60ef7cbcc1f97d968345faa924ddbd4f8de08af3790ffc4934c5a",
+      "size": 262
+    },
+    {
+      "path": "Scenes/Setting Scene/Presenter/RRWebSettingPresenter.m",
+      "sha256": "d9f58ac30a5efb1b4e920f2e93b7c6298b10c175d40ae181b0685dd376ff6cc9",
+      "size": 7888
+    }
+  ],
+  "pbx_lines": [
+    "\t\tD418CDDF22311907004F5706 /* RRWebSettingPresenter.m in Sources */ = {isa = PBXBuildFile; fileRef = D418CDDE22311907004F5706 /* RRWebSettingPresenter.m */; };\n",
+    "\t\tD47A3957223172EB006251A6 /* SourceHanSerifCN-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = D47A7A242219112F00F13194 /* SourceHanSerifCN-Light.otf */; };\n",
+    "\t\tD4E0F8F9221149F000902540 /* RPFontLoader.m in Sources */ = {isa = PBXBuildFile; fileRef = D4E0F8F8221149F000902540 /* RPFontLoader.m */; };\n",
+    "\t\tD418CDDD22311907004F5706 /* RRWebSettingPresenter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RRWebSettingPresenter.h; sourceTree = \"<group>\"; };\n",
+    "\t\tD418CDDE22311907004F5706 /* RRWebSettingPresenter.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RRWebSettingPresenter.m; sourceTree = \"<group>\"; };\n",
+    "\t\tD47A7A242219112F00F13194 /* SourceHanSerifCN-Light.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = \"SourceHanSerifCN-Light.otf\"; sourceTree = \"<group>\"; };\n",
+    "\t\tD499418821FC9AB10041B998 /* SourceHanSerifCN-SemiBold.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = \"SourceHanSerifCN-SemiBold.otf\"; sourceTree = \"<group>\"; };\n",
+    "\t\tD499418921FC9AB10041B998 /* SourceHanSerifCN-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = \"SourceHanSerifCN-Regular.otf\"; sourceTree = \"<group>\"; };\n",
+    "\t\tD4E0F8F7221149F000902540 /* RPFontLoader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = RPFontLoader.h; sourceTree = \"<group>\"; };\n",
+    "\t\tD4E0F8F8221149F000902540 /* RPFontLoader.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = RPFontLoader.m; sourceTree = \"<group>\"; };\n",
+    "\t\t\t\tD4E0F8F7221149F000902540 /* RPFontLoader.h */,\n",
+    "\t\t\t\tD4E0F8F8221149F000902540 /* RPFontLoader.m */,\n",
+    "\t\t\t\tD418CDDD22311907004F5706 /* RRWebSettingPresenter.h */,\n",
+    "\t\t\t\tD418CDDE22311907004F5706 /* RRWebSettingPresenter.m */,\n",
+    "\t\t\t\tD47A7A242219112F00F13194 /* SourceHanSerifCN-Light.otf */,\n",
+    "\t\t\t\tD499418821FC9AB10041B998 /* SourceHanSerifCN-SemiBold.otf */,\n",
+    "\t\t\t\tD499418921FC9AB10041B998 /* SourceHanSerifCN-Regular.otf */,\n",
+    "\t\t\t\tD47A3957223172EB006251A6 /* SourceHanSerifCN-Light.otf in Resources */,\n",
+    "\t\t\t\tD418CDDF22311907004F5706 /* RRWebSettingPresenter.m in Sources */,\n",
+    "\t\t\t\tD4E0F8F9221149F000902540 /* RPFontLoader.m in Sources */,\n"
+  ],
+  "pbx_ids": [
+    "D418CDDD22311907004F5706",
+    "D418CDDE22311907004F5706",
+    "D418CDDF22311907004F5706",
+    "D47A3957223172EB006251A6",
+    "D47A7A242219112F00F13194",
+    "D499418821FC9AB10041B998",
+    "D499418921FC9AB10041B998",
+    "D4E0F8F7221149F000902540",
+    "D4E0F8F8221149F000902540",
+    "D4E0F8F9221149F000902540"
+  ],
+  "plist_block": "\t<key>UIAppFonts</key>\n\t<array>\n\t\t<string>SourceHanSerifCN-Light.otf</string>\n\t</array>\n"
+}

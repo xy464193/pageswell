@@ -1,0 +1,36 @@
+{
+    "setting": [
+        {
+            "title": "reader.settings.version",
+            "value": null,
+            "action": null,
+            "switchkey": null,
+            "select": null,
+            "type": 0
+        },
+        {
+            "title": "reader.settings.privacy-policy",
+            "value": null,
+            "action": "openPrivacyPolicy",
+            "switchkey": null,
+            "select": null,
+            "type": 1
+        },
+        {
+            "title": "reader.settings.open-source-notices",
+            "value": null,
+            "action": "openSourceNotices",
+            "switchkey": null,
+            "select": null,
+            "type": 1
+        },
+        {
+            "title": "reader.clear-web-cache",
+            "value": null,
+            "action": "clearCache",
+            "switchkey": null,
+            "select": null,
+            "type": 0
+        }
+    ]
+}

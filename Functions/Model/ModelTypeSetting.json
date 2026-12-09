@@ -1,0 +1,36 @@
+{
+    "setting": [
+        {
+            "title": "reader.preferences",
+            "value": null,
+            "action": null,
+            "switchkey": null,
+            "select": null,
+            "type": 2
+        },
+        {
+            "title": "reader.appearance",
+            "value": "UISetting",
+            "action": "openUISetting:",
+            "switchkey": null,
+            "select": null,
+            "type": 4
+        },
+        {
+            "title": "reader.behavior.title",
+            "value": "FuncSetting",
+            "action": "openUISetting:",
+            "switchkey": null,
+            "select": null,
+            "type": 4
+        },
+        {
+            "title": "reader.about",
+            "value": "AboutSetting",
+            "action": "openUISetting:",
+            "switchkey": null,
+            "select": null,
+            "type": 4
+        }
+    ]
+}

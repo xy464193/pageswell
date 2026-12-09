@@ -1,0 +1,20 @@
+{
+    "setting": [
+        {
+            "title": "reader.icloud-restore-local-title",
+            "value": "localTime",
+            "action": "rewriteLocal:",
+            "switchkey": null,
+            "select": null,
+            "type": 5
+        },
+        {
+            "title": "reader.icloud-snapshot-create",
+            "value": "iCloudTime",
+            "action": "rewriteiCloud:",
+            "switchkey": null,
+            "select": null,
+            "type": 5
+        }
+    ]
+}

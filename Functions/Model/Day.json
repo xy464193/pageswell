@@ -1,0 +1,29 @@
+ 
+{
+    "setting": [
+        {
+            "title": "reader.default-theme",
+            "value": "theme0",
+            "action": "setTheme0",
+            "switchkey": null,
+            "select": null,
+            "type": 6
+        },
+        {
+            "title": "reader.warm-gray",
+            "value": "theme1",
+            "action": "setTheme1",
+            "switchkey": null,
+            "select": null,
+            "type": 6
+        },
+        {
+            "title": "reader.beige",
+            "value": "theme2",
+            "action": "setTheme2",
+            "switchkey": null,
+            "select": null,
+            "type": 6
+        }
+    ]
+}

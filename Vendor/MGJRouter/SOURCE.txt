@@ -1,0 +1,4 @@
+Source: https://github.com/MrLongZX/Read-MGJRouter-Source-Code
+Commit: a2b89d4b97239d9a5ccea1a4267e48261d6a664f
+Directory: MGJRouter/
+Upstream podspec version: 0.10.0

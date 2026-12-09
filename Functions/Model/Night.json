@@ -1,0 +1,21 @@
+
+{
+    "setting": [
+        {
+            "title": "reader.default-theme",
+            "value": "theme0d",
+            "action": "setTheme0d",
+            "switchkey": null,
+            "select": null,
+            "type": 6
+        },
+        {
+            "title": "reader.charcoal",
+            "value": "theme1d",
+            "action": "setTheme1d",
+            "switchkey": null,
+            "select": null,
+            "type": 6
+        }
+    ]
+}
